@@ -256,6 +256,8 @@
 *      (안내 버튼은 부모당 1개, DOM상 첫 번째 버튼의 위치로 생성되고 날짜는 해당 부모 내 가장 빠른 오픈 시간 기준)
 *   4) 버튼은 부모의 직계 자식이어야 하며, 부모는 position: relative 여야 함
 *   5) 같은 부모에 nextNoticeBtn + '기간 속성 없는 상시 노출 버튼'을 섞지 말 것 (안내 버튼이 겹쳐 생길 수 있음)
+*      → 종료일(data-common-remove-day)만 있는 버튼도 동일. 함께 써야 하면 과거 날짜의 data-common-reserved-day를 추가해 활성으로 인식시킬 것
+*        ex.) data-common-reserved-day="2026-01-01 00:00:00" data-common-remove-day="2026-11-26 00:00:00"
 *   6) 날짜 형식 오류(YYYY-MM-DD [HH:mm:ss] 외)면 hide 상태로 남고 안내도 생기지 않음
 *   7) 안내 버튼은 태그명 + style만 복제해 새로 생성 (class는 adt-eventnotice-button만 부여)
 *      → 버튼 위치/크기는 반드시 inline style(top/left/width/height)로 지정할 것
