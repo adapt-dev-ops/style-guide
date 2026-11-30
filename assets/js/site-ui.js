@@ -240,6 +240,28 @@
 * - 노출 속성: data-common-reserved-day="2026-04-01 00:00:00"
 * - 비노출 클래스 및 속성: class="hide" data-common-remove-day="2026-04-01 00:00:00"
 * - 기간 노출: data-common-visible-month="2026-04-01~2026-04-30 00:00:00, 2026-06-01~2026-06-30 00:00:00" (쉼표 구간, ~로 시작·끝, 범위 밖이면 제거)
+* - 날짜만 입력해도 됨: "2026-04-01" → "2026-04-01 00:00:00"으로 자동 보정
+*   (remove-day를 날짜만 쓰면 해당 날짜 00:00에 제거되므로, 그 전날까지만 노출됨)
+*
+* [다음 오픈/종료 안내 알럿]
+* - 사용법: 기간 속성(data-common-reserved-day)이 있는 버튼에 class="nextNoticeBtn" 추가
+*   · 현재 노출 중인 버튼이 없을 때, 같은 위치에 투명 안내 버튼이 생기고 클릭 시 알럿 노출
+*   · 다음 오픈 예정 있음 → '다음 이벤트는 YYYY년 M월 D일 HH시 mm분에 시작됩니다.'
+*   · 모든 버튼 종료     → '이벤트가 종료되었습니다.'
+* - [주의사항]
+*   1) nextNoticeBtn 클래스가 없으면 기존 동작과 동일 (안내 버튼 생성 안 함)
+*   2) data-common-reserved-day 속성이 없는 버튼은 nextNoticeBtn이 있어도 대상이 아님
+*   3) 같은 부모 안의 nextNoticeBtn은 '같은 위치(style)에서 기간만 교대되는 버튼'이어야 함
+*      → 위치가 다른 버튼(다른 상품/다른 영역)은 부모를 분리할 것 (부모 class명은 무관)
+*      (안내 버튼은 부모당 1개, DOM상 첫 번째 버튼의 위치로 생성되고 날짜는 해당 부모 내 가장 빠른 오픈 시간 기준)
+*   4) 버튼은 부모의 직계 자식이어야 하며, 부모는 position: relative 여야 함
+*   5) 같은 부모에 nextNoticeBtn + '기간 속성 없는 상시 노출 버튼'을 섞지 말 것 (안내 버튼이 겹쳐 생길 수 있음)
+*   6) 날짜 형식 오류(YYYY-MM-DD [HH:mm:ss] 외)면 hide 상태로 남고 안내도 생기지 않음
+*   7) 안내 버튼은 태그명 + style만 복제해 새로 생성 (class는 adt-eventnotice-button만 부여)
+*      → 버튼 위치/크기는 반드시 inline style(top/left/width/height)로 지정할 것
+*      → a 태그는 href="javascript:", button 태그는 type="button"이 자동 부여됨
+*      → 태그와 무관하게 공통 style이 적용됨 (기존 버튼 style의 해당 값은 덮어써짐)
+*   8) 시간은 사용자 PC 시간 기준
 * ============================================================ */
 (function (){
   var now = new Date();
@@ -257,12 +279,42 @@
       return new Date(str.replace(/-/g, '/'));
   }
 
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+  // 다음 오픈 안내 (nextNoticeBtn 클래스가 있는 요소만)
+  var NOTICE_CLASS = 'nextNoticeBtn';
+  var noticeGroups = []; // { parent: Element, starts: [Date], tpl: { tag, style } }
+
+  function getGroup(parentEl) {
+      for (var i = 0; i < noticeGroups.length; i++) {
+          if (noticeGroups[i].parent === parentEl) return noticeGroups[i];
+      }
+      var g = { parent: parentEl, starts: [], tpl: null };
+      noticeGroups.push(g);
+      return g;
+  }
+
   // 노출 처리
   $('[data-common-reserved-day]').each(function () {
       var start = parseDateTime($(this).data('common-reserved-day'));
+
+      // 클래스가 있는 요소는 상태와 무관하게 그룹/템플릿을 먼저 등록
+      var g = null;
+      if ($(this).hasClass(NOTICE_CLASS)) {
+          g = getGroup(this.parentNode);
+          // 클래스는 브랜드마다 다를 수 있으므로 복제하지 않고 태그명/style만 저장
+          if (!g.tpl) {
+              g.tpl = {
+                  tag: this.tagName.toLowerCase(),
+                  style: $(this).attr('style') || ''
+              };
+          }
+      }
+
       if (start && now >= start) {
           $(this).removeClass('hide');
-      }else if (start && now < start) {
+      } else if (start && now < start) {
+          if (g) g.starts.push(start); // 시작 전인 것만 다음 오픈 후보
           $(this).remove();
       }
   });
@@ -274,6 +326,52 @@
           $(this).remove();
       }
   });
+
+  // 그룹별로, 현재 활성 버튼이 없을 때만 안내 버튼 생성
+  // ex.) 다음 이벤트는 2026년 12월 2일 08시 05분에 시작됩니다.
+  // ex.) 이벤트가 종료되었습니다.
+  $.each(noticeGroups, function (i, g) {
+      var $parent = $(g.parent);
+      var hasActive = $parent.children('.' + NOTICE_CLASS + '[data-common-reserved-day]').length > 0;
+      if (hasActive || !g.tpl) return;
+
+      var msg;
+      if (g.starts.length) {
+          // 다음 오픈 예정이 있는 경우
+          g.starts.sort(function (a, b) { return a - b; });
+          var next = g.starts[0];
+          msg = '다음 이벤트는 ' + next.getFullYear() + '년 '
+              + (next.getMonth() + 1) + '월 '
+              + next.getDate() + '일 '
+              + pad(next.getHours()) + '시 '
+              + pad(next.getMinutes()) + '분에 시작됩니다.';
+      } else {
+          // 마지막 버튼까지 모두 종료된 경우
+          msg = '이벤트가 종료되었습니다.';
+      }
+
+      // 새 요소 생성: 태그명 + style만 이식 (브랜드별 클래스/전역 핸들러 영향 차단)
+      var $btn = $('<' + g.tpl.tag + '/>')
+          .attr({
+              'class': 'adt-eventnotice-button',
+              'style': g.tpl.style,
+              'aria-label': msg
+          })
+          .css({ position: 'absolute', display: 'block', padding: '0', background: 'transparent', border: '0', outline: '0', cursor: 'pointer' })
+          .on('click', function (e) {
+              e.preventDefault();
+              alert(msg);
+          });
+
+      // 태그별 속성 분기: a → href, button → type (form 내부 submit 방지)
+      if (g.tpl.tag === 'a') {
+          $btn.attr('href', 'javascript:');
+      } else if (g.tpl.tag === 'button') {
+          $btn.attr('type', 'button');
+      }
+
+      $btn.appendTo($parent);
+  }); 
 
   // 기간 내에만 노출, 범위 밖이면 제거 처리
   $('[data-common-visible-month]').each(function () {
@@ -300,7 +398,7 @@
           $el.removeClass('hide');
       }
   });
-})();  
+})();
 
 /* ============================================================
 * 06. Apple 기기 WebP -> GIF 강제 복구
