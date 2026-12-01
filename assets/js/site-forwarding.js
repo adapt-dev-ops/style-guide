@@ -47,10 +47,8 @@
       "openDays": [
         "수",
         "목",
-        "금",
         "토",
-        "일",
-        "월"
+        "일"
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
@@ -64,10 +62,8 @@
       "openDays": [
         "수",
         "목",
-        "금",
         "토",
-        "일",
-        "월"
+        "일"
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26ver2.html",
@@ -153,10 +149,8 @@
       "openDays": [
         "수",
         "목",
-        "금",
         "토",
-        "일",
-        "월"
+        "일"
       ],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
@@ -167,8 +161,7 @@
       "brands": [
         "오브제"
       ],
-      "openDays": [
-      ],
+      "openDays": [],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/comeback25.html",
       "reservedDay": "2026-11-14",
@@ -178,8 +171,7 @@
       "brands": [
         "오브제"
       ],
-      "openDays": [
-      ],
+      "openDays": [],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/newfriend.html",
       "reservedDay": "",
@@ -242,10 +234,8 @@
       "openDays": [
         "수",
         "목",
-        "금",
         "토",
-        "일",
-        "월"
+        "일"
       ],
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
@@ -297,10 +287,8 @@
       "openDays": [
         "수",
         "목",
-        "금",
         "토",
-        "일",
-        "월"
+        "일"
       ],
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
@@ -344,10 +332,8 @@
       "openDays": [
         "수",
         "목",
-        "금",
         "토",
-        "일",
-        "월"
+        "일"
       ],
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/friendsale26.html",
@@ -441,10 +427,8 @@
       "openDays": [
         "수",
         "목",
-        "금",
         "토",
-        "일",
-        "월"
+        "일"
       ],
       "landingUrl": "https://epais.kr/product/detail.html?product_no=83",
       "targetPath": "/event/friendsale26.html",
