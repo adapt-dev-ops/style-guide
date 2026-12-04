@@ -86,6 +86,8 @@
         "푸드"
       ],
       "openDays": [
+        "수",
+        "토"
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/newfriend.html",
