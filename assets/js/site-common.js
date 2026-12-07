@@ -332,7 +332,7 @@
     // 'drdayr.com',
     // 'duorexin.com',
     // 'obge.co.kr',
-    'manfidence.cafe24.com',
+    // 'manfidence.cafe24.com',
   ];
 
   var host = window.location.hostname.replace(/^www\./, '');
