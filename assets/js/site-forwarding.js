@@ -7,6 +7,7 @@
  * 
  * → style-guide 저장소의 assets/js/site-forwarding.js가 자동으로 업데이트됨
  * → 설정이 스크립트에 직접 포함되어 있어 별도 fetch 불필요
+ * → 상단 띠배너: FORWARDING_SETTINGS 행에 "banners" 추가 (사용법은 applyDateVisibility 주석)
  */
  
 (function() {
@@ -36,9 +37,7 @@
       ],
       "openDays": [],
       "landingUrl": "/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html",
-      "reservedDay": "",
-      "removeDay": ""      
+      "targetPath": "/event/secretsale.html"
     },
     {
       "brands": [
@@ -52,8 +51,10 @@
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+      ]
     },
     {
       "brands": [
@@ -67,8 +68,10 @@
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26ver2.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+      ]
     },
     {
       "brands": [
@@ -77,9 +80,7 @@
       "openDays": [
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
-      "targetPath": "/event/comeback25.html",
-      "reservedDay": "2026-11-14",
-      "removeDay": "2026-11-16"
+      "targetPath": "/event/comeback25.html"
     },
     {
       "brands": [
@@ -90,9 +91,7 @@
         "토"
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
-      "targetPath": "/event/newfriend.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/newfriend.html"
     },
     {
       "brands": [
@@ -100,9 +99,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
-      "targetPath": "/event/membershipsale.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/membershipsale.html"
     },
     {
       "brands": [
@@ -110,9 +107,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
-      "targetPath": "/event/specialmember.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/specialmember.html"
     },
     {
       "brands": [
@@ -120,9 +115,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
-      "targetPath": "/event/familysale.html",
-      "reservedDay": "2026-08-29",
-      "removeDay": "2026-08-31"
+      "targetPath": "/event/familysale.html"
     },
     {
       "brands": [
@@ -130,9 +123,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
-      "targetPath": "/event/familysale.html?type=friendtalk",
-      "reservedDay": "2026-08-29",
-      "removeDay": "2026-08-31"
+      "targetPath": "/event/familysale.html?type=friendtalk"
     },
     {
       "brands": [
@@ -140,9 +131,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html",
-      "reservedDay": "2026-08-01",
-      "removeDay": "2026-08-03"
+      "targetPath": "/event/secretsale.html"
     },
     {
       "brands": [
@@ -156,8 +145,10 @@
       ],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+      ]
     },
     {
       "brands": [
@@ -165,9 +156,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
-      "targetPath": "/event/comeback25.html",
-      "reservedDay": "2026-11-14",
-      "removeDay": "2026-11-16"
+      "targetPath": "/event/comeback25.html"
     },
     {
       "brands": [
@@ -175,9 +164,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
-      "targetPath": "/event/newfriend.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/newfriend.html"
     },
     {
       "brands": [
@@ -185,9 +172,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://obge.co.kr/event/friendsale26.html",
-      "targetPath": "/event/membershipsale.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/membershipsale.html"
     },
     {
       "brands": [
@@ -195,9 +180,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://obge.co.kr/event/friendsale26.html",
-      "targetPath": "/event/specialmember.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/specialmember.html"
     },
     {
       "brands": [
@@ -205,9 +188,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
-      "targetPath": "/event/familysale.html",
-      "reservedDay": "2026-08-29",
-      "removeDay": "2026-08-31"
+      "targetPath": "/event/familysale.html"
     },
     {
       "brands": [
@@ -215,9 +196,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
-      "targetPath": "/event/familysale.html?type=friendtalk",
-      "reservedDay": "2026-08-29",
-      "removeDay": "2026-08-31"
+      "targetPath": "/event/familysale.html?type=friendtalk"
     },
     {
       "brands": [
@@ -225,9 +204,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://95problems.com/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html",
-      "reservedDay": "2026-08-01",
-      "removeDay": "2026-08-03"
+      "targetPath": "/event/secretsale.html"
     },
     {
       "brands": [
@@ -241,8 +218,10 @@
       ],
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+      ]
     },
     {
       "brands": [
@@ -250,9 +229,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://95problems.com/event/bestsale26.html",
-      "targetPath": "/event/familysale.html",
-      "reservedDay": "2026-08-29",
-      "removeDay": "2026-08-31"
+      "targetPath": "/event/familysale.html"
     },
     {
       "brands": [
@@ -260,9 +237,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://95problems.com/event/bestsale26.html",
-      "targetPath": "/event/familysale.html?type=friendtalk",
-      "reservedDay": "2026-08-29",
-      "removeDay": "2026-08-31"
+      "targetPath": "/event/familysale.html?type=friendtalk"
     },
     {
       "brands": [
@@ -270,9 +245,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html",
-      "reservedDay": "2026-08-01",
-      "removeDay": "2026-08-03"
+      "targetPath": "/event/secretsale.html"
     },
     {
       "brands": [
@@ -294,8 +267,10 @@
       ],
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+      ]
     },
     {
       "brands": [
@@ -303,9 +278,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
-      "targetPath": "/event/familysale.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/familysale.html"
     },
     {
       "brands": [
@@ -313,9 +286,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
-      "targetPath": "/event/familysale.html?type=friendtalk",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/familysale.html?type=friendtalk"
     },
     {
       "brands": [
@@ -323,9 +294,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
-      "targetPath": "/event/secretsale.html",
-      "reservedDay": "2026-08-01",
-      "removeDay": "2026-08-03"
+      "targetPath": "/event/secretsale.html"
     },
     {
       "brands": [
@@ -339,8 +308,10 @@
       ],
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/friendsale26.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+      ]        
     },
     {
       "brands": [
@@ -348,9 +319,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
-      "targetPath": "/event/dayrfriendsale26.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/event/dayrfriendsale26.html"
     },
     {
       "brands": [
@@ -358,9 +327,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
-      "targetPath": "/product/list.html?cate_no=24&page_type=friendsale26",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/product/list.html?cate_no=24&page_type=friendsale26"
     },
     {
       "brands": [
@@ -368,9 +335,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=51",
-      "targetPath": "/product/list.html?cate_no=51&page_type=friendsale26",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/product/list.html?cate_no=51&page_type=friendsale26"
     },
     {
       "brands": [
@@ -378,9 +343,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://duorexin.com/product/detail.html?product_no=11",
-      "targetPath": "/product/detail.html?product_no=32",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/product/detail.html?product_no=32"
     },
     {
       "brands": [
@@ -388,9 +351,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://duorexin.com/product/detail.html?product_no=11",
-      "targetPath": "/product/detail.html?product_no=51",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/product/detail.html?product_no=51"
     },
     {
       "brands": [
@@ -398,9 +359,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://duorexin.com/product/detail.html?product_no=11",
-      "targetPath": "/product/detail.html?product_no=52",
-      "reservedDay": "",
-      "removeDay": ""
+      "targetPath": "/product/detail.html?product_no=52"
     },
     {
       "brands": [
@@ -408,9 +367,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://duorexin.com/product/detail.html?product_no=11",
-      "targetPath": "/product/detail.html?product_no=53",
-      "reservedDay": "2026-10-10",
-      "removeDay": "2026-10-12"
+      "targetPath": "/product/detail.html?product_no=53"
     },
     {
       "brands": [
@@ -418,9 +375,7 @@
       ],
       "openDays": [],
       "landingUrl": "https://duorexin.com/product/detail.html?product_no=11",
-      "targetPath": "/product/detail.html?product_no=54",
-      "reservedDay": "2026-10-10",
-      "removeDay": "2026-10-12"
+      "targetPath": "/product/detail.html?product_no=54"
     },
     {
       "brands": [
@@ -432,10 +387,12 @@
         "토",
         "일"
       ],
-      "landingUrl": "https://epais.kr/product/detail.html?product_no=83",
+      "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
       "targetPath": "/event/friendsale26.html",
-      "reservedDay": "",
-      "removeDay": ""
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+      ]
     }
   ];
 
@@ -675,60 +632,117 @@
   }
 
   /**
-   * data-reserved-day / data-remove-day 속성 기반 노출 제어
-   * - FORWARDING_SETTINGS에 reservedDay / removeDay가 있으면 그 값을 우선 사용
-   * - 없으면 HTML 속성값 사용
+   * 상단 띠배너 노출 제어 — FORWARDING_SETTINGS 행의 banners
+   * (기존 data-reserved-day / data-remove-day 속성 방식은 쓰지 않음. 이 함수로 대체)
+   *
+   * [페이지] 빈 자리 하나만 둠
+   *   div class="Emergency top-alert-banner hide" data-forwarding-banner
+   *   ※ data-common-reserved-day 같은 site-ui.js 속성은 붙이지 말 것 (site-ui.js가 먼저 지울 수 있음)
+   *
+   * [설정] 같은 브랜드 + targetPath 행에 적음
+   *   "banners": [
+   *     { "days": ["수", "목"], "text": "메시지 받으신 회원님 한정! <em>블프 최저가 혜택</em>", "blink": false },
+   *     { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 정상가</em>", "blink": true }
+   *   ]
+   *   · days  : 노출 요일 (openDays처럼 배열). 오늘이 든 항목이 없으면 띠배너 숨김
+   *   · 같은 요일이 여러 항목에 있으면 위에 적은 항목 사용
+   *   · text  : 태그 사용 가능 (노란 강조는 <em>…</em>, 줄바꿈은 <br> 등). 전체를 <i>로 자동으로 감쌈
+   *             → 이미 <i>…</i>로 감싸 적었으면 한 번 더 감싸지 않음
+   *             → 태그 속성에 따옴표가 필요하면 작은따옴표 사용 (ex. <span style='color:red'>)
+   *   · blink : true면 깜빡임(no-ani 클래스 제거), false거나 안 적으면 깜빡임 없음(no-ani 추가)
+   *   · 요일은 사용자 PC 시간 기준
    */
   function applyDateVisibility() {
-    var now = new Date();
-
-    function parseDateTime(str) {
-      if (!str) return null;
-      if (/^\d{4}-\d{2}-\d{2}$/.test(str)) str += ' 00:00:00';
-      return new Date(str.replace(/-/g, '/'));
-    }
+    var el = document.querySelector('[data-forwarding-banner]');
+    if (!el) return;
 
     var currentBrand = getCurrentBrand();
-    var overrideReservedDay = null;
-    var overrideRemoveDay = null;
+    if (!currentBrand) return;
 
-    if (currentBrand) {
-      var currentPathOnly = window.location.pathname;
-      for (var i = 0; i < FORWARDING_SETTINGS.length; i++) {
-        var s = FORWARDING_SETTINGS[i];
-        if (!s.brands || !s.brands.includes(currentBrand)) continue;
-        if (!s.targetPath) continue;
-        if (!s.reservedDay && !s.removeDay) continue;
-        var targetPathOnly = s.targetPath.split('?')[0];
-        if (!currentPathOnly.endsWith(targetPathOnly) && currentPathOnly !== targetPathOnly) continue;
-        overrideReservedDay = s.reservedDay || null;
-        overrideRemoveDay = s.removeDay || null;
-        console.log('[Forwarding] date 오버라이드:', targetPathOnly, overrideReservedDay, overrideRemoveDay);
-        break;
-      }
+    var DAYS = ['일', '월', '화', '수', '목', '금', '토'];
+    var currentDay = getCurrentDay();
+
+    function hideBanner(reason) {
+      el.classList.add('hide');
+      console.log('[Forwarding] 띠배너 숨김 -', reason);
     }
 
-    document.querySelectorAll('[data-reserved-day]').forEach(function(el) {
-      var dateStr = overrideReservedDay || el.getAttribute('data-reserved-day');
-      var start = parseDateTime(dateStr);
-      if (start && now >= start) el.classList.remove('hide');
-    });
+    // targetPath 비교: 경로 끝부분 + (있으면) 쿼리 파라미터까지
+    function matchesTargetPath(targetPath) {
+      var parts = targetPath.split('?');
+      if (!window.location.pathname.endsWith(parts[0])) return false;
+      if (!parts[1]) return true;
+      var currentParams = new URLSearchParams(window.location.search);
+      var ok = true;
+      new URLSearchParams(parts[1]).forEach(function(value, key) {
+        if (currentParams.get(key) !== value) ok = false;
+      });
+      return ok;
+    }
 
-    document.querySelectorAll('[data-remove-day]').forEach(function(el) {
-      var dateStr = overrideRemoveDay || el.getAttribute('data-remove-day');
-      var end = parseDateTime(dateStr);
-      if (end && now >= end) el.remove();
-    });
+    // 이 페이지의 banners가 있는 행 찾기 (쿼리까지 지정한 행 우선)
+    var row = null;
+    for (var i = 0; i < FORWARDING_SETTINGS.length; i++) {
+      var s = FORWARDING_SETTINGS[i];
+      if (!s.brands || !s.brands.includes(currentBrand)) continue;
+      if (!s.targetPath || !Array.isArray(s.banners)) continue;
+      if (!matchesTargetPath(s.targetPath)) continue;
+      if (!row || (s.targetPath.includes('?') && !row.targetPath.includes('?'))) row = s;
+    }
+    if (!row) {
+      console.log('[Forwarding] 띠배너 설정 없음 - 그대로 둠');
+      return;
+    }
+
+    // 오늘 요일이 든 첫 번째 항목
+    var banner = null;
+    for (var k = 0; k < row.banners.length; k++) {
+      var b = row.banners[k] || {};
+      var days = Array.isArray(b.days) ? b.days : [];
+      var badDays = days.filter(function(d) { return DAYS.indexOf(d) === -1; });
+      if (!days.length || badDays.length) {
+        console.warn('[Forwarding] 띠배너 days 형식 오류 - 항목 건너뜀:', b);
+        continue;
+      }
+      if (days.indexOf(currentDay) === -1) continue;
+      if (!b.text) {
+        console.warn('[Forwarding] 띠배너 text 없음 - 항목 건너뜀:', b);
+        continue;
+      }
+      banner = b;
+      break;
+    }
+    if (!banner) return hideBanner('오늘(' + currentDay + ') 노출할 항목 없음');
+
+    // 문구 채우기: 태그 그대로 넣고 <i>로 감쌈 (이미 <i>…</i> 하나로 적었으면 그대로)
+    var text = String(banner.text).trim();
+    el.innerHTML = text;
+    var alreadyI = el.childNodes.length === 1 && el.firstChild.nodeName === 'I';
+    if (!alreadyI) el.innerHTML = '<i>' + text + '</i>';
+
+    // 깜빡임: blink true면 no-ani 제거, 아니면 추가
+    el.classList.toggle('no-ani', banner.blink !== true);
+    el.classList.remove('hide');
+    console.log('[Forwarding] 띠배너 노출:', currentDay, '→', text, '/ blink:', banner.blink === true);
+  }
+
+  // 띠배너 처리 중 오류가 나도 포워딩은 계속되게
+  function runDateVisibility() {
+    try {
+      applyDateVisibility();
+    } catch (e) {
+      console.warn('[Forwarding] 띠배너 처리 오류:', e);
+    }
   }
 
   // 페이지 로드 시 실행
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function() {
-      applyDateVisibility();
+      runDateVisibility();
       checkAndForward();
     });
   } else {
-    applyDateVisibility();
+    runDateVisibility();
     checkAndForward();
   }
 })();
