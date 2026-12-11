@@ -52,8 +52,8 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -69,8 +69,8 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26ver2.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -146,8 +146,8 @@
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -219,8 +219,8 @@
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -268,8 +268,8 @@
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -309,8 +309,8 @@
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]        
     },
     {
@@ -390,8 +390,8 @@
       "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false }
+        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     }
   ];
