@@ -25,7 +25,7 @@
     'm.food-ology.co.kr': '푸드',
     'm.obge.co.kr': '오브제',
     'm.95problems.com': '95',
-  };
+  }; 
 
   /**
   * 포워딩 설정 (Lambda가 자동으로 업데이트)
@@ -69,8 +69,8 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26ver2.html",
       "banners": [
-        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
-        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -146,8 +146,8 @@
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
-        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -219,8 +219,8 @@
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
-        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -268,8 +268,8 @@
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
-        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
     {
@@ -309,8 +309,8 @@
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
-        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]        
     },
     {
@@ -390,8 +390,8 @@
       "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-        { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
-        { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em>", "blink": false },
+          { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     }
   ];
@@ -457,16 +457,44 @@
   }
 
   /**
+   * 우회 키(관리자용) 확인 — 키 원문 대신 SHA-256 해시 앞 16자만 저장
+   * URL 파라미터 이름을 하나씩 해시해서 BYPASS_HASH와 같으면 우회
+   * 해시 기능이 없는 환경에서는 우회하지 않음(일반 고객과 같게 동작)
+   */
+  const BYPASS_HASH = 'cf0b854f5a17fdad';
+
+  function checkBypass(callback) {
+    const names = Array.from(new URLSearchParams(window.location.search).keys()).filter(Boolean);
+    if (!names.length || !(window.crypto && window.crypto.subtle && window.TextEncoder)) {
+      callback(false);
+      return;
+    }
+    Promise.all(names.map(function(name) {
+      return window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(name)).then(function(buf) {
+        return Array.from(new Uint8Array(buf), function(x) { return ('0' + x.toString(16)).slice(-2); }).join('').slice(0, 16);
+      });
+    })).then(function(hashes) {
+      callback(hashes.indexOf(BYPASS_HASH) !== -1);
+    }, function() {
+      callback(false);
+    });
+  }
+
+  /**
    * 포워딩 체크 및 실행
    */
   function checkAndForward() {
     // 우회 파라미터 체크 (관리자용)
-    const urlParams = new URLSearchParams(window.location.search);
-    if (urlParams.has('12345qwert')) {
-      console.log('[Forwarding] 우회 파라미터 감지. 리다이렉트 건너뜀.');
-      return;
-    }
+    checkBypass(function(isBypass) {
+      if (isBypass) {
+        console.log('[Forwarding] 우회 파라미터 감지. 리다이렉트 건너뜀.');
+        return;
+      }
+      runForward();
+    });
+  }
 
+  function runForward() {
     const currentBrand = getCurrentBrand();
     const currentDay = getCurrentDay();
 
