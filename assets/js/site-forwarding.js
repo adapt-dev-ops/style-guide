@@ -88,7 +88,9 @@
       ],
       "openDays": [
         "수",
-        "토"
+        "목",
+        "토",
+        "일"
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/newfriend.html"
@@ -162,7 +164,12 @@
       "brands": [
         "오브제"
       ],
-      "openDays": [],
+      "openDays": [
+        "수",
+        "목",
+        "토",
+        "일"
+      ],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/newfriend.html"
     },
@@ -223,6 +230,27 @@
           { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
+    {
+      "brands": [
+        "95"
+      ],
+      "openDays": [
+        "수",
+        "목",
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://95problems.com/event/bestsale26.html",
+      "targetPath": "/event/comeback25.html"
+    },
+    {
+      "brands": [
+        "95"
+      ],
+      "openDays": [],
+      "landingUrl": "https://95problems.com/event/bestsale26.html",
+      "targetPath": "/event/newfriend.html"
+    },    
     {
       "brands": [
         "95"
