@@ -35,19 +35,9 @@
       "brands": [
         "푸드"
       ],
-      "openDays": [],
-      "landingUrl": "/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html"
-    },
-    {
-      "brands": [
-        "푸드"
-      ],
       "openDays": [
         "수",
-        "목",
-        "토",
-        "일"
+        "목"
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
@@ -62,9 +52,7 @@
       ],
       "openDays": [
         "수",
-        "목",
-        "토",
-        "일"
+        "목"
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26ver2.html",
@@ -78,6 +66,36 @@
         "푸드"
       ],
       "openDays": [
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
+      "targetPath": "/event/secretsale.html",
+      "banners": [
+          // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 <br>인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+      ]
+    },
+    {
+      "brands": [
+        "푸드"
+      ],
+      "openDays": [
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
+      "targetPath": "/event/secretsalever2.html",
+      "banners": [
+          // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 <br>인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+      ]
+    },
+    {
+      "brands": [
+        "푸드"
+      ],
+      "openDays": [
       ],
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/comeback25.html"
@@ -131,19 +149,9 @@
       "brands": [
         "오브제"
       ],
-      "openDays": [],
-      "landingUrl": "https://obge.co.kr/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html"
-    },
-    {
-      "brands": [
-        "오브제"
-      ],
       "openDays": [
         "수",
-        "목",
-        "토",
-        "일"
+        "목"
       ],
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
@@ -151,6 +159,21 @@
           { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
+    },    
+    {
+      "brands": [
+        "오브제"
+      ],
+      "openDays": [
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://obge.co.kr/event/bestsale26.html",
+      "targetPath": "/event/secretsale.html",
+      "banners": [
+        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 <br>인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+      ]      
     },
     {
       "brands": [
@@ -209,19 +232,9 @@
       "brands": [
         "95"
       ],
-      "openDays": [],
-      "landingUrl": "https://95problems.com/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html"
-    },
-    {
-      "brands": [
-        "95"
-      ],
       "openDays": [
         "수",
-        "목",
-        "토",
-        "일"
+        "목"
       ],
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
@@ -229,6 +242,21 @@
           { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
+    },    
+    {
+      "brands": [
+        "95"
+      ],
+      "openDays": [
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://95problems.com/event/bestsale26.html",
+      "targetPath": "/event/secretsale.html",
+      "banners": [
+        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 <br>인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+      ]      
     },
     {
       "brands": [
@@ -271,9 +299,31 @@
       "brands": [
         "풀리"
       ],
-      "openDays": [],
+      "openDays": [
+        "수",
+        "목"
+      ],
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
-      "targetPath": "/event/secretsale.html"
+      "targetPath": "/event/friendsale26.html",
+      "banners": [
+          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+      ]
+    },    
+    {
+      "brands": [
+        "풀리"
+      ],
+      "openDays": [
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
+      "targetPath": "/event/secretsale.html",
+      "banners": [
+        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 <br>인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+      ]      
     },
     {
       "brands": [
@@ -282,23 +332,6 @@
       "openDays": [],
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/summerbf26.html"
-    },
-    {
-      "brands": [
-        "풀리"
-      ],
-      "openDays": [
-        "수",
-        "목",
-        "토",
-        "일"
-      ],
-      "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
-      "targetPath": "/event/friendsale26.html",
-      "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-          // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
-      ]
     },
     {
       "brands": [
@@ -320,19 +353,9 @@
       "brands": [
         "drdayr"
       ],
-      "openDays": [],
-      "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
-      "targetPath": "/event/secretsale.html"
-    },
-    {
-      "brands": [
-        "drdayr"
-      ],
       "openDays": [
         "수",
-        "목",
-        "토",
-        "일"
+        "목"
       ],
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/friendsale26.html",
@@ -340,6 +363,21 @@
           { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]        
+    },    
+    {
+      "brands": [
+        "drdayr"
+      ],
+      "openDays": [
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
+      "targetPath": "/event/secretsale.html",
+      "banners": [
+        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 <br>인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+      ]      
     },
     {
       "brands": [
@@ -411,15 +449,28 @@
       ],
       "openDays": [
         "수",
-        "목",
-        "토",
-        "일"
+        "목"
       ],
       "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
       "targetPath": "/event/friendsale26.html",
       "banners": [
           { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
+      ]
+    },
+    {
+      "brands": [
+        "에이페"
+      ],
+      "openDays": [
+        "토",
+        "일"
+      ],
+      "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
+      "targetPath": "/event/secretsale.html",
+      "banners": [
+        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 <br>인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
       ]
     }
   ];
