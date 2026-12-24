@@ -73,7 +73,7 @@
       "targetPath": "/event/secretsale.html",
       "banners": [
           // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
+          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
       ]
     },
     {
@@ -88,7 +88,7 @@
       "targetPath": "/event/secretsalever2.html",
       "banners": [
           // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
+          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
       ]
     },
     {
@@ -172,7 +172,7 @@
       "targetPath": "/event/secretsale.html",
       "banners": [
         // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -255,7 +255,7 @@
       "targetPath": "/event/secretsale.html",
       "banners": [
         // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -322,7 +322,7 @@
       "targetPath": "/event/secretsale.html",
       "banners": [
         // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -376,7 +376,7 @@
       "targetPath": "/event/secretsale.html",
       "banners": [
         // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -470,7 +470,7 @@
       "targetPath": "/event/secretsale.html",
       "banners": [
         // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
       ]
     }
   ];
