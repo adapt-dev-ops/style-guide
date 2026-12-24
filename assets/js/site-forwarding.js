@@ -825,9 +825,9 @@
     var text = String(banner.text).trim();
     el.innerHTML = text;
     var alreadyI = el.childNodes.length === 1 && el.firstChild.nodeName === 'I';
-    // if (!alreadyI) el.innerHTML = '<i>' + text + '</i>';
+    if (!alreadyI) el.innerHTML = '<i>' + text + '</i>';
     // 임시 문구 추가 - 261224
-    if (!alreadyI) el.innerHTML = '<i>' + text + '</i><p style="font-size: min(3.4vw, 24px); color: #fff;">보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>';
+    // if (!alreadyI) el.innerHTML = '<i>' + text + '</i><p style="font-size: min(3.4vw, 24px); color: #fff;">보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>';
 
     // 깜빡임: blink true면 no-ani 제거, 아니면 추가
     el.classList.toggle('no-ani', banner.blink !== true);
