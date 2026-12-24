@@ -42,7 +42,7 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
@@ -57,7 +57,7 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26ver2.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
@@ -72,8 +72,8 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/secretsale.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
       ]
     },
     {
@@ -87,8 +87,8 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/secretsalever2.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-          { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
       ]
     },
     {
@@ -156,7 +156,7 @@
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },    
@@ -171,8 +171,8 @@
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/secretsale.html",
       "banners": [
-        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+        // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -239,7 +239,7 @@
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },    
@@ -254,8 +254,8 @@
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/secretsale.html",
       "banners": [
-        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+        // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -306,7 +306,7 @@
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },    
@@ -321,8 +321,8 @@
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/secretsale.html",
       "banners": [
-        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+        // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -360,7 +360,7 @@
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]        
     },    
@@ -375,8 +375,8 @@
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/secretsale.html",
       "banners": [
-        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+        // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
       ]      
     },
     {
@@ -454,7 +454,7 @@
       "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
+          { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
           // { "days": ["토", "일"], "text": "오늘 단 하루만! <em>선착순 추가 할인 + 무료배송까지!</em>", "blink": false }
       ]
     },
@@ -469,8 +469,8 @@
       "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
       "targetPath": "/event/secretsale.html",
       "banners": [
-        // { "days": ["수", "목"], "text": "오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em>", "blink": false },
-        { "days": ["토", "일"], "text": "<em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요", "blink": false }
+        // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
+        { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; color: #fff;'>보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>", "blink": false }
       ]
     }
   ];
@@ -825,9 +825,9 @@
     var text = String(banner.text).trim();
     el.innerHTML = text;
     var alreadyI = el.childNodes.length === 1 && el.firstChild.nodeName === 'I';
-    if (!alreadyI) el.innerHTML = '<i>' + text + '</i>';
-    // 임시 문구 추가 - 261224
-    // if (!alreadyI) el.innerHTML = '<i>' + text + '</i><p style="font-size: min(3.4vw, 24px); color: #fff;">보유 적립금에 따라 더 저렴한 금액으로 구매 가능합니다!</p>';
+    // if (!alreadyI) el.innerHTML = '<i>' + text + '</i>';
+    // 임시 구조 변경 - 261224
+    if (!alreadyI) el.innerHTML = text;
 
     // 깜빡임: blink true면 no-ani 제거, 아니면 추가
     el.classList.toggle('no-ani', banner.blink !== true);
