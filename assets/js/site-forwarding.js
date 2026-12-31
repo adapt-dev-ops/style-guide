@@ -48,8 +48,9 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; padding-bottom: 10px; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
+          // { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; padding-bottom: 10px; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>신년맞이 최저가 당첨!</em>오늘만 선착순 무료증정까지!</i>", "class": "", "blink": false }
       ]
     },
     {
@@ -63,8 +64,8 @@
       "landingUrl": "https://food-ology.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26ver2.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; padding-bottom: 10px; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>신년맞이 최저가 당첨!</em>오늘만 선착순 무료증정까지!</i>", "blink": false }
       ]
     },
     {
@@ -162,8 +163,8 @@
       "landingUrl": "https://obge.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; padding-bottom: 10px; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>신년맞이 최저가 당첨!</em>오늘만 선착순 무료증정까지!</i>", "blink": false }
       ]
     },    
     {
@@ -245,8 +246,8 @@
       "landingUrl": "https://95problems.com/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i>", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>신년맞이 최저가 당첨!</em>오늘만 선착순 무료증정까지!</i>", "blink": false }
       ]
     },    
     {
@@ -312,8 +313,8 @@
       "landingUrl": "https://full-y.co.kr/event/bestsale26.html",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; padding-bottom: 10px; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>신년맞이 최저가 당첨!</em>오늘만 선착순 무료증정까지!</i>", "blink": false }
       ]
     },    
     {
@@ -366,8 +367,8 @@
       "landingUrl": "https://drdayr.co.kr/product/list.html?cate_no=24",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; padding-bottom: 10px; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>신년맞이 최저가 당첨!</em>오늘만 선착순 무료증정까지!</i>", "blink": false }
       ]        
     },    
     {
@@ -460,8 +461,8 @@
       "landingUrl": "https://epais.kr/product/detail.html?product_no=166",
       "targetPath": "/event/friendsale26.html",
       "banners": [
-          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다!</em></i>", "blink": false },
-          { "days": ["토", "일"], "text": "<i><em>2026년 마지막 적립금</em>으로 인기상품을 <em>최저가</em>에 구매하세요</i><p style='font-size: min(3.4vw, 24px); font-weight: 600; padding-bottom: 10px; color: #fff;'>보유 적립금에 따라 <em style='color: #FFFF0A;'>더 저렴한 금액</em>으로 구매 가능합니다!</p>", "blink": false }
+          // { "days": ["수", "목"], "text": "<i>오늘종료! <em>내일부터 모든 상품이 정상가로 변경됩니다</em></i>", "blink": false },
+          { "days": ["토", "일"], "text": "<i><em>신년맞이 최저가 당첨!</em>오늘만 선착순 무료증정까지!</i>", "blink": false }
       ]
     },
     {
@@ -755,7 +756,8 @@
    * [설정] 같은 브랜드 + targetPath 행에 적음
    *   "banners": [
    *     { "days": ["수", "목"], "text": "메시지 받으신 회원님 한정! <em>블프 최저가 혜택</em>", "blink": false },
-   *     { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 정상가</em>", "blink": true }
+   *     { "days": ["토", "일"], "text": "오늘종료! <em>내일부터 정상가</em>", "blink": true },
+   *     { "days": ["월"], "text": "주말 특가!", "class": "type-weekend is-large" }
    *   ]
    *   · days  : 노출 요일 (openDays처럼 배열). 오늘이 든 항목이 없으면 띠배너 숨김
    *   · 같은 요일이 여러 항목에 있으면 위에 적은 항목 사용
@@ -763,6 +765,10 @@
    *             → 이미 <i>…</i>로 감싸 적었으면 한 번 더 감싸지 않음
    *             → 태그 속성에 따옴표가 필요하면 작은따옴표 사용 (ex. <span style='color:red'>)
    *   · blink : true면 깜빡임(no-ani 클래스 제거), false거나 안 적으면 깜빡임 없음(no-ani 추가)
+   *   · class : (선택) 띠배너에 추가할 클래스. 공백으로 구분한 문자열("a b") 또는 배열(["a","b"])
+   *             → 안 적으면 아무것도 추가하지 않음 (기존 동작 그대로)
+   *             → blink와 별개로 동작하며, 'hide'와 클래스명으로 쓸 수 없는 값은 무시됨
+   *             → 클래스의 스타일은 스킨 CSS에 따로 정의해야 함
    *   · 요일은 사용자 PC 시간 기준
    */
   function applyDateVisibility() {
@@ -778,6 +784,15 @@
     function hideBanner(reason) {
       el.classList.add('hide');
       console.log('[Forwarding] 띠배너 숨김 -', reason);
+    }
+
+    // banner.class → 추가할 클래스 배열 ("a b" 문자열 / ["a","b"] 배열 모두 허용)
+    // 클래스명으로 쓸 수 없는 값과 노출 제어용 'hide'는 제외
+    function toClassList(value) {
+      var arr = Array.isArray(value) ? value : String(value == null ? '' : value).split(/\s+/);
+      return arr.filter(function(c) {
+        return typeof c === 'string' && /^[A-Za-z_][\w-]*$/.test(c) && c !== 'hide';
+      });
     }
 
     // targetPath 비교: 경로 끝부분 + (있으면) 쿼리 파라미터까지
@@ -838,7 +853,12 @@
     // 깜빡임: blink true면 no-ani 제거, 아니면 추가
     el.classList.toggle('no-ani', banner.blink !== true);
     el.classList.remove('hide');
-    console.log('[Forwarding] 띠배너 노출:', currentDay, '→', text, '/ blink:', banner.blink === true);
+
+    // 추가 클래스: banner.class에 적은 클래스를 더함 (없으면 아무 일도 안 함)
+    var extraClasses = toClassList(banner.class);
+    extraClasses.forEach(function(c) { el.classList.add(c); });
+
+    console.log('[Forwarding] 띠배너 노출:', currentDay, '→', text, '/ blink:', banner.blink === true, '/ class:', extraClasses.join(' ') || '(없음)');
   }
 
   // 띠배너 처리 중 오류가 나도 포워딩은 계속되게
